@@ -1,0 +1,138 @@
+/* 
+Base CSS for Loan Approval Prediction System
+CSS variables will be injected and overridden dynamically by app.py based on theme selection.
+*/
+
+/* Smooth theme transitions */
+body, [data-testid="stAppViewContainer"], [data-testid="stSidebar"], div[data-testid="stForm"] {
+    transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+/* Custom Card Container */
+.custom-card {
+    background-color: var(--card-bg, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    color: var(--text-color, #0f172a);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Section Title */
+.section-title {
+    color: var(--accent-color, #2563eb);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--accent-color, #2563eb);
+    padding-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+/* Results Cards */
+.result-approved {
+    background-color: var(--success-bg, #dcfce7);
+    color: var(--success-text, #166534);
+    border-left: 5px solid var(--success-border, #22c55e);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.result-rejected {
+    background-color: var(--danger-bg, #fee2e2);
+    color: var(--danger-text, #991b1b);
+    border-left: 5px solid var(--danger-border, #ef4444);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.result-approved h3, .result-rejected h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+/* Factor Breakdown / Risk Items */
+.factor-item {
+    background-color: var(--factor-bg, #f8fafc);
+    border-left: 4px solid var(--factor-border, #64748b);
+    color: var(--text-color, #0f172a);
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-size: 0.95rem;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.factor-positive {
+    border-left-color: #22c55e;
+}
+
+.factor-negative {
+    border-left-color: #ef4444;
+}
+
+/* Custom Buttons (Primary Action) */
+.stButton>button {
+    background: linear-gradient(135deg, var(--btn-grad-1, #2563eb) 0%, var(--btn-grad-2, #1d4ed8) 100%);
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Title Banner */
+.title-banner {
+    background: linear-gradient(135deg, var(--banner-bg-1, #1e293b) 0%, var(--banner-bg-2, #0f172a) 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.title-banner h1 {
+    font-weight: 700;
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.title-banner p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-top: 10px;
+    font-weight: 300;
+}
+
+/* Base text overrides for native components */
+label, p, span, div, h1, h2, h3, h4, h5, h6 {
+    transition: color 0.4s ease;
+}
+
+/* Metric Containers */
+div[data-testid="stMetric"] {
+    background-color: var(--card-bg, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    padding: 15px;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}

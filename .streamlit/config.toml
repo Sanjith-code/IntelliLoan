@@ -1,0 +1,12 @@
+[theme]
+# These base settings ensure Streamlit's native components align with our custom UI
+primaryColor = "#2563eb"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"
+font = "sans serif"
+
+[server]
+port = 8501
+address = "127.0.0.1"
+headless = true

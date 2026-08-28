@@ -1,0 +1,35 @@
+# 1. Credentials & Secrets (CRITICAL)
+.streamlit/secrets.toml
+.env
+*.env
+
+# 2. Python Virtual Environments
+venv/
+env/
+.venv/
+Scripts/
+
+# 3. Python Cache & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 4. Testing & Debugging (pytest)
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# 5. OS & IDE System Files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# 6. Data Files (Optional but recommended for SaaS)
+# Un-comment this if you don't want to upload test CSVs
+# *.csv
+Resend_API.txt
+*.db
